@@ -808,8 +808,13 @@ routing = 1
 2, ocsp.digicert.com
 2, push.apple.com
 2, identity.apple.com
+2, apps.apple.com
+2, downloaddispatch.itunes.apple.com
+2, iosapps.itunes.apple.com
+2, mzstatic.com
+2, osxapps.itunes.apple.com
+2, phobos.apple.com
 2, 3lateral.com
-2, artstation.com
 2, capturingreality.com
 2, cubicmotion.com
 2, battlebreakers.com
