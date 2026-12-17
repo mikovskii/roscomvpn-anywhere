@@ -1,7 +1,7 @@
 {
   "geoip": {
     "repository": "hydraponique/roscomvpn-geoip",
-    "tag": "202612161414"
+    "tag": "202612170941"
   },
   "geosite": {
     "repository": "hydraponique/roscomvpn-geosite",
