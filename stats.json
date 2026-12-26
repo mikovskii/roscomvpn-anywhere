@@ -3,7 +3,7 @@
   "sources": {
     "geoip": {
       "repository": "hydraponique/roscomvpn-geoip",
-      "tag": "202612251022"
+      "tag": "202612260949"
     },
     "geosite": {
       "repository": "hydraponique/roscomvpn-geosite",
@@ -12,7 +12,7 @@
   },
   "profiles": {
     "DEFAULT": {
-      "rules": 38895
+      "rules": 38742
     },
     "WHITELIST": {
       "rules": 8142
@@ -21,9 +21,9 @@
   "files": [
     {
       "path": "DEFAULT/DIRECT.arrs",
-      "rules": 37821,
-      "bytes": 733276,
-      "sha256": "052dc6532dbe0e0f8a6414591b1e64ea062ef2f00546df62033817aa08616a5b"
+      "rules": 37668,
+      "bytes": 730248,
+      "sha256": "3698193631a22404fdc108f8b21acc44e7485bd239f770d7468552257516e851"
     },
     {
       "path": "DEFAULT/PROXY.arrs",
